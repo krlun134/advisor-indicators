@@ -1031,7 +1031,7 @@
   "lower": 3.75,
   "upper": 4.0,
   "effective": 3.89,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "freq": "d"
  },
  "cpi_headline": {
@@ -6232,7 +6232,7 @@
    ]
   }
  ],
- "updated_at": "2026-12-05T21:13:05+00:00",
+ "updated_at": "2026-12-06T21:09:33+00:00",
  "errors": {
   "cpi_headline": "No year-ago value to compute CPIAUCNS inflation",
   "cpi_core": "No year-ago value to compute CPILFENS inflation",

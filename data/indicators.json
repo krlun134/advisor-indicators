@@ -1,20 +1,16 @@
 {
  "sp500": {
-  "value": 7196.6,
-  "date": "2026-12-17",
+  "value": 7301.33,
+  "date": "2026-12-18",
   "freq": "d",
-  "day_pct": 3.1906717445168375,
-  "ytd_pct": 5.128916806661321,
-  "drawdown_pct": -7.959273199785644,
+  "day_pct": 1.455270544423759,
+  "ytd_pct": 6.6588269666204125,
+  "drawdown_pct": -6.619831613788596,
   "high": {
    "value": 7818.93,
    "date": "2026-10-06"
   },
   "history": [
-   [
-    "2025-12-17",
-    6721.43
-   ],
    [
     "2025-12-18",
     6774.76
@@ -1018,20 +1014,24 @@
    [
     "2026-12-17",
     7196.6
+   ],
+   [
+    "2026-12-18",
+    7301.33
    ]
   ]
  },
  "treasury10": {
-  "value": 4.99,
-  "date": "2026-12-17",
-  "prev": 4.9,
+  "value": 4.98,
+  "date": "2026-12-18",
+  "prev": 4.99,
   "freq": "d"
  },
  "fed_funds": {
   "lower": 4.0,
   "upper": 4.25,
   "effective": 4.14,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "freq": "d"
  },
  "cpi_headline": {
@@ -1059,9 +1059,9 @@
   "freq": "w"
  },
  "tbill3m": {
-  "value": 4.29,
-  "date": "2026-12-17",
-  "prev": 4.28,
+  "value": 4.3,
+  "date": "2026-12-18",
+  "prev": 4.29,
   "freq": "d"
  },
  "debt_pct_gdp": {
@@ -1096,21 +1096,17 @@
    "note": "Price index, not total return",
    "prefix": "",
    "measure": "level",
-   "value": 7196.6,
-   "date": "2026-12-17",
+   "value": 7301.33,
+   "date": "2026-12-18",
    "freq": "d",
-   "day_pct": 3.1906717445168375,
-   "ytd_pct": 5.128916806661321,
-   "drawdown_pct": -7.959273199785644,
+   "day_pct": 1.455270544423759,
+   "ytd_pct": 6.6588269666204125,
+   "drawdown_pct": -6.619831613788596,
    "high": {
     "value": 7818.93,
     "date": "2026-10-06"
    },
    "history": [
-    [
-     "2025-12-17",
-     6721.43
-    ],
     [
      "2025-12-18",
      6774.76
@@ -2114,6 +2110,10 @@
     [
      "2026-12-17",
      7196.6
+    ],
+    [
+     "2026-12-18",
+     7301.33
     ]
    ]
   },
@@ -6230,7 +6230,7 @@
    ]
   }
  ],
- "updated_at": "2026-12-20T17:39:07+00:00",
+ "updated_at": "2026-12-21T21:33:55+00:00",
  "errors": {
   "shiller_pe": "multpl.com failed (main page: network error ([Errno 111] Connection refused); table page: network error ([Errno 111] Connection refused))"
  }
